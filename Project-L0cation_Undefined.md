@@ -4,10 +4,10 @@ All that can help you in mapstalking, searching for the unknown on maps.
 
 Here you can find maps:
 
-*historical
-*rare
-*general geographic
-*various thematic
+* historical
+* rare
+* general geographic
+* various thematic
 
 and much more.
 
